@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Argument Atelier — Reasoning Studio</title><link rel="stylesheet" href="style.css"></head>
+<body><header><a class="brand" href="./"><span class="logo">✳</span> Argument Atelier</a><span class="badge">LEARNING STUDIO</span></header>
+<main><section class="intro"><div class="eyebrow">FIELDWORK / CRITICAL THINKING</div><h1>Make your thinking visible.</h1><p>Build an argument one connection at a time. Test your evidence, invite objections, and strengthen your conclusion.</p></section>
+<div class="layout"><aside><h2>01 / Pick a prompt</h2><p>Start with a challenge or write your own.</p><div id="prompts"></div><button id="custom" class="secondary">＋ Custom argument</button><div class="tip"><strong>Studio note</strong><p>A claim is a position. Evidence gives a reason to believe it. A counterargument tests its limits.</p></div></aside>
+<section class="studio"><div class="sectionhead"><div><div class="eyebrow">WORKBENCH</div><h2 id="title">Argument map</h2></div><span id="saved" role="status">Saved locally</span></div>
+<label for="claim">Your claim</label><textarea id="claim" rows="2" maxlength="500" placeholder="What do you believe?"></textarea>
+<div class="connector" aria-hidden="true">↓</div><div class="sectionhead"><h3>Supporting evidence</h3><button id="addEvidence" class="small">＋ Add</button></div><div id="evidence"></div>
+<div class="connector" aria-hidden="true">↕</div><div class="sectionhead"><h3>Counterarguments</h3><button id="addCounter" class="small">＋ Add</button></div><div id="counter"></div>
+<div class="review"><h3>02 / Reflection</h3><p id="feedback" aria-live="polite"></p><label for="revision">Revised conclusion</label><textarea id="revision" rows="3" maxlength="1000" placeholder="How does the objection change your view?"></textarea></div>
+<div class="actions"><button id="export">Export notes ↓</button><button id="reset" class="secondary">Reset map</button></div></section></div>
+</main><footer>Argument Atelier · A private learning workspace · Your notes stay in this browser.</footer><script src="app.js"></script></body></html>
